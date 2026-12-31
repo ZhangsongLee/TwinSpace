@@ -1,0 +1,12 @@
+# 构建产物
+TwinSpace.exe
+TwinSpace-v*.exe
+*.Tests.exe
+
+# 本地测试运行时文件
+test-prefs.json*
+qa-layout.json*
+
+# 编辑器与系统文件
+Thumbs.db
+desktop.ini

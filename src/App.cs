@@ -13,7 +13,9 @@ using Timer=System.Windows.Forms.Timer;
 [assembly:AssemblyTitle("TwinSpace")]
 [assembly:AssemblyDescription("双屏独立桌面")]
 [assembly:AssemblyProduct("TwinSpace")]
-[assembly:AssemblyVersion("1.7.0.0")]
+[assembly:AssemblyVersion("0.1.0.0")]
+[assembly:AssemblyFileVersion("0.1.0.0")]
+[assembly:AssemblyInformationalVersion("0.1.0")]
 
 namespace TwinSpace
 {
